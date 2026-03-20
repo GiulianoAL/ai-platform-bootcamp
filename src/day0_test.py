@@ -16,4 +16,6 @@ response = client.responses.create(
     input="Reply with exactly: Day 0 connection successful"
 )
 
+print("OpenAI API test succeeded GiulianoAl test .")
+print("Response:")
 print(response.output_text)
